@@ -1,6 +1,6 @@
 # Gabriel Rodrigues Vieira
 
-Desenvolvo APIs com **PHP, Laravel e MySQL**. Estou no 4º período de Análise e Desenvolvimento de Sistemas.
+Gosto de programar e resolver problemas. Aprendo na prática com projetos pessoais e da faculdade.
 
 ### Backend e bancos de dados
 
